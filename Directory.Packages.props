@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <FrameworkPackageVersion Condition="'$(TargetFramework)' == 'netstandard2.0' or '$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net9.0'">11.0.0</FrameworkPackageVersion>
+    <FrameworkPackageVersion Condition="'$(TargetFramework)' == 'netstandard2.0' or '$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net9.0'">10.0.14</FrameworkPackageVersion>
     <FrameworkPackageVersion Condition="'$(FrameworkPackageVersion)' == ''">11.0.0</FrameworkPackageVersion>
   </PropertyGroup>
   <ItemGroup>
