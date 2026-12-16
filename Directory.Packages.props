@@ -1,8 +1,8 @@
 <Project>
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <FrameworkPackageVersion Condition="'$(TargetFramework)' == 'netstandard2.0' or '$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net9.0'">10.0.14</FrameworkPackageVersion>
-    <FrameworkPackageVersion Condition="'$(FrameworkPackageVersion)' == ''">11.0.0</FrameworkPackageVersion>
+    <FrameworkPackageVersion Condition="'$(TargetFramework)' == 'netstandard2.0' or '$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net9.0'">10.0.16</FrameworkPackageVersion>
+    <FrameworkPackageVersion Condition="'$(FrameworkPackageVersion)' == ''">11.0.1</FrameworkPackageVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
@@ -20,7 +20,7 @@
     <PackageVersion Include="Microsoft.Extensions.Options" Version="$(FrameworkPackageVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="$(FrameworkPackageVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Options.DataAnnotations" Version="$(FrameworkPackageVersion)" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="MQTTnet" Version="5.2.0.1603" />
     <PackageVersion Include="RabbitMQ.Client" Version="7.3.0" />
     <PackageVersion Include="System.Collections.Immutable" Version="$(FrameworkPackageVersion)" />
