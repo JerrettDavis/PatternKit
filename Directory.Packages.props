@@ -27,8 +27,8 @@
     <PackageVersion Include="System.Collections.Immutable" Version="$(FrameworkPackageVersion)" />
     <PackageVersion Include="System.Linq.Async" Version="7.0.1" />
     <PackageVersion Include="System.Threading.Tasks.Extensions" Version="4.6.3" />
-    <PackageVersion Include="TinyBDD" Version="0.19.52" />
-    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.52" />
+    <PackageVersion Include="TinyBDD" Version="0.19.56" />
+    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.56" />
     <PackageVersion Include="Testcontainers" Version="4.17.0" />
     <PackageVersion Include="Testcontainers.RabbitMq" Version="4.17.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
